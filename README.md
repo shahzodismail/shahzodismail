@@ -41,6 +41,12 @@ The honest parts happen lower down — in state tables, routes, and dropped fram
 > infrastructure & labs    — packet tracer for speed, gns3 when it lies
 > research notes           — short write-ups on misconfigs worth keeping
 ```
+### `work`
+
+| repo | scope |
+| :--- | :--- |
+| **[enterprise-network-vlan-ospf-acl](https://github.com/shahzodismail/enterprise-network-vlan-ospf-acl)** | 5 VLANs, OSPF area 0, STP failover, inbound ACLs; fault log includes an open DHCP exclusion case |
+
 ---
 
 ```text
